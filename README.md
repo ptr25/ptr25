@@ -1,32 +1,18 @@
-# hello, i'm pranathi ✿
+<img src="./hello-pink.svg" width="580" alt="Hello world, I'm Pranathi">
 
-```javascript
-const pranathi = {
-  studies: "Computer Science @ IIIT Kottayam",
-  interests: ["quantum computing", "cybersecurity", "design"],
-  currently: "building, learning & asking questions"
-};
-```
+I’m a B.Tech Computer Science student at IIIT Kottayam. I build for the web and explore quantum computing, cybersecurity, and design.
 
-I enjoy making things that are useful, thoughtful, and a little creative. Lately, I’ve been exploring quantum computing, building for the web, and contributing to open source.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./trex-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./trex-light.svg">
+  <img src="./trex-dark.svg" width="480" alt="Pink T-Rex jumping over blocks">
+</picture>
 
 ## Tech stack
 
-| | |
-| :--- | :--- |
-| **Languages** | C · C++ · Python · Java · JavaScript · TypeScript |
-| **Web & apps** | React · React Native · Flutter · Hugo · iOS |
-| **Tools & design** | Firebase · Figma · Wix |
-| **Exploring** | Quantum computing · Qiskit · Cybersecurity |
-
-## A few things I do
-
-- Explore quantum networks and contribute to Qiskit.
-- Build software and experiment with interfaces.
-- Share ideas on stage, organise events, and make art.
-
-## Find me
+- **Languages** · `C` `C++` `Python` `Java` `JavaScript` `TypeScript`
+- **Web & apps** · `React` `React Native` `Flutter` `Hugo` `iOS`
+- **Backend** · `Firebase` (Authentication, Cloud Functions, App Hosting, Messaging)
+- **Design** · `Figma` `Wix`
 
 [Portfolio](https://pranathi.me) · [LinkedIn](https://linkedin.com/in/pranathi-tr-152547278) · [Substack](https://substack.com/@pranathitr)
-
-<sub>forever curious, rarely quiet.</sub>
