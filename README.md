@@ -1,6 +1,6 @@
 <img src="./hello-pink.svg" width="580" alt="Hello world, I'm Pranathi">
 
-I’m a B.Tech Computer Science student at IIIT Kottayam. I build for the web and explore quantum computing, cybersecurity, and design.
+✿ I’m just a girl and a B.Tech Computer Science student at IIIT Kottayam. I build for the web and explore quantum computing and cybersecurity. ✿
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./trex-dark.svg">
